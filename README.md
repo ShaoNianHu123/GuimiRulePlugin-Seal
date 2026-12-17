@@ -1,5 +1,7 @@
 # 诡秘之主 D20 规则 —— 海豹 (SealDice) 移植版
 
+> **已归档 / 迁移通知（2026-12-17）**：本仓库已停止独立开发并转为只读归档。[SealDice 版](https://github.com/ShaoNianHu123/GuimiRulePlugin/tree/master/platforms/sealdice)已迁入主仓库，并随 [v1.2.0](https://github.com/ShaoNianHu123/GuimiRulePlugin/releases/tag/sealdice-v1.2.0) 发布。请前往主仓库获取新版源码、安装包和说明；本仓库的历史提交、标签与旧 Release 保留不变。
+
 原 [GuimiRulePlugin](https://github.com/ShaoNianHu123/GuimiRulePlugin) (OlivOS/Python) 和 [GuimiRulePlugin-Dice](https://github.com/ShaoNianHu123/GuimiRulePlugin-Dice) (Dice!/Lua) 的海豹 (SealDice) JavaScript 移植版。
 
 > ⚠️ 声明：本项目由 AI 辅助编程完成，使用前请自行测试。
